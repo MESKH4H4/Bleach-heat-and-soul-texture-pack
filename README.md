@@ -61,4 +61,4 @@ Install only one edition at a time. Remove or move an existing pack before switc
 
 ## Credits and disclaimer
 
-Texture pack and manual edits by **MESKH4H4**. HDcube models used for upscaling; PPSSPP used for texture replacement. This unofficial fan project is not affiliated with the game publishers. No game ISO or executable is included. Use your own copy of the game.
+Texture pack and manual edits by **MESKH4H4**. HDcube models used for upscaling; PPSSPP used for texture replacement.
