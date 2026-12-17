@@ -25,15 +25,15 @@ The [comparison website](https://meskh4h4.github.io/Bleach-heat-and-soul-texture
 
 ## Downloads
 
-Choose **one** texture pack. The original archive names are retained to preserve existing links. Sizes are approximate as displayed on the Release page.
+Choose **one** texture pack. The original v1.0 archives have been renamed for clarity; their contents remain unchanged. Sizes are approximate as displayed on the Release page.
 
-| Original archive | Size | Download |
+| Edition | Size | Download |
 | --- | ---: | --- |
-| UCJS10008-8bits.rar | 1.02 GB | [RAR](https://github.com/MESKH4H4/Bleach-heat-and-soul-texture-pack/releases/download/v1.0/UCJS10008-8bits.rar) |
-| UCJS10008-24bits.rar | 942 MB | [RAR](https://github.com/MESKH4H4/Bleach-heat-and-soul-texture-pack/releases/download/v1.0/UCJS10008-24bits.rar) |
-| Original PSP texture dump | 28.9 MB | [RAR](https://github.com/MESKH4H4/Bleach-heat-and-soul-texture-pack/releases/download/v1.0/dump.rar) |
+| HD PNG Normal | 1.02 GB | [RAR](https://github.com/MESKH4H4/Bleach-heat-and-soul-texture-pack/releases/download/v1.0/Bleach.Heat.the.Soul.HD.PNG.Normal.rar) |
+| HD PNG Vivid Images | 942 MB | [RAR](https://github.com/MESKH4H4/Bleach-heat-and-soul-texture-pack/releases/download/v1.0/Bleach.Heat.the.Soul.HD.PNG.Vivid.rar) |
+| Original PSP texture dump | 28.9 MB | [RAR](https://github.com/MESKH4H4/Bleach-heat-and-soul-texture-pack/releases/download/v1.0/Bleach.Heat.the.Soul.PSP.Original.Dump.rar) |
 
-The dump is an optional resource for texture pack creators, not an installation requirement. The legacy filenames are archive identifiers, not a claim about actual PNG channel depth.
+The dump is an optional resource for texture pack creators, not an installation requirement. The former 8bits and 24bits archive names referred to the Normal and Vivid editions respectively, not to different PNG channel depths.
 
 ## Installation
 
@@ -61,4 +61,4 @@ Install only one edition at a time. Remove or move an existing pack before switc
 
 ## Credits and disclaimer
 
-Texture pack and manual edits by **MESKH4H4**. HDcube models used for upscaling; PPSSPP used for texture replacement.
+Texture pack and manual edits by **MESKH4H4**. HDcube models used for upscaling; PPSSPP used for texture replacement. This unofficial fan project is not affiliated with the game publishers. No game ISO or executable is included. Use your own copy of the game.
